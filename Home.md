@@ -3,7 +3,7 @@ Plus4U work log enhancement
 
 ***
 
-Browser user script decorates the Plus4U work log page to integrate JIRA issue tracker.
+Browser user script which decorates the Plus4U work log page to integrate JIRA issue tracker.
 The primary goal is to allow writing work log records directly into JIRA the moment they are created in the Plus4U work log page.
 
 ***
