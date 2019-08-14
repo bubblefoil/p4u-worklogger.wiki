@@ -7,6 +7,7 @@ There you go, buttons!
 
 ## Adjust time by arrow keys
 You don't have to type in the time anymore. Just use Up/Down arrows to increment/decrement hours or minutes.
+![Up/Down arrow keys change working time](https://github.com/bubblefoil/p4u-worklogger/raw/master/doc/time-adjustment-shortcuts.png)
 
 ## Confirm dialog by Ctrl+Enter
 This tend to be the standard shortcut. Now it saves work log record and closed the dialog.
